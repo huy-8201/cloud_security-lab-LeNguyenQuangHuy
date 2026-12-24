@@ -16,7 +16,7 @@ html {
 }
 
 body {
-  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+   font-family: "Roboto", sans-serif;
   background: var(--mau-nen);
   color: var(--mau-chu);
   line-height: 1.6;
@@ -58,6 +58,7 @@ body {
   text-align: center;
   padding: 80px 20px;
   background: linear-gradient(135deg, #d9efe6, #fdebd3);
+  
 }
 
 .banner h1 {
@@ -156,3 +157,6 @@ h2 {
 .footer h2 {
   margin-bottom: 12px;
 }
+.banner img { 
+  display: block; max-width: 100%; height: auto; margin: 24px auto 0;
+ }
